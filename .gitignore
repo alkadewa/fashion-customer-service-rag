@@ -1,0 +1,9 @@
+# Jalur data mentah dan folder sementara yang berukuran besar
+data/raw/
+temp_backup/
+*.zip
+
+# Python environment & cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
